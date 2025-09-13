@@ -1,4 +1,4 @@
-# DropshipPro - Site de Dropshipping
+# VerNag - Site de Dropshipping
 
 Um site de dropshipping moderno e responsivo com funcionalidades completas para e-commerce.
 
